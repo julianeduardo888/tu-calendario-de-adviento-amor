@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#6e1d3d" />
+  <meta name="description" content="31 días y 31 sorpresas hechas con amor para Luisa." />
+  <title>31 días para ti, Luisa ♡</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="data.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+
+  <header class="site-header wrap">
+    <a href="#inicio" class="brand" aria-label="Ir al inicio">♡ <span>para Luisa</span></a>
+    <span class="brand-side">hecho con todo mi amor <span aria-hidden="true">✦</span></span>
+  </header>
+
+  <main id="inicio">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Un diciembre solo nuestro <span aria-hidden="true">✦</span></p>
+        <h1 id="hero-title">31 días<br /> <em>para ti,</em> Luisa<span class="dot">.</span></h1>
+        <p class="hero-subtitle">Mi flaquita preciosa, este regalo tiene un pedacito de lo mucho que me haces sentir. Cada día guarda unas palabras, una sonrisa o una pequeña sorpresa para ti.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#calendario">Descubrir el calendario <span aria-hidden="true">↗</span></a>
+          <span class="soft-note">Del 1 al 31 de diciembre de 2026</span>
+        </div>
+        <div class="hero-signature">con cariño, para mi niña <span>♡</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Ilustración de un sobre de amor">
+        <span class="doodle doodle-star" aria-hidden="true">✳</span>
+        <span class="doodle doodle-heart" aria-hidden="true">♡</span>
+        <span class="doodle doodle-sparkle" aria-hidden="true">✧</span>
+        <div class="visual-circle"></div>
+        <div class="polaroid" aria-hidden="true">
+          <div class="polaroid-photo"><span>☾</span><span>♡</span><span>✦</span></div>
+          <span class="polaroid-caption">nuestros primeros capítulos...</span>
+        </div>
+        <div class="envelope" aria-hidden="true">
+          <div class="envelope-back"></div>
+          <div class="envelope-paper"><span>para mi flaquita</span><strong>te elijo a ti ♡</strong></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-stamp">♡</div>
+        </div>
+        <div class="side-label">31 pequeños motivos para sonreír</div>
+      </div>
+    </section>
+
+    <section class="message-band wrap" aria-label="Dedicatoria">
+      <span class="band-star" aria-hidden="true">✳</span>
+      <div>
+        <p class="message-small">UNA HISTORIA QUE APENAS COMIENZA</p>
+        <p class="message-large">No llevamos toda una vida, <em>pero qué bonito es empezar a escribirla contigo.</em></p>
+      </div>
+      <span class="band-heart" aria-hidden="true">♡</span>
+    </section>
+
+    <section class="calendar-section wrap" id="calendario" aria-labelledby="calendar-title">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow calendar-eyebrow">31 sobres · 31 sorpresas · 1 persona especial</p>
+          <h2 id="calendar-title">Un detallito <em>cada día</em><span class="dot">.</span></h2>
+          <p class="section-desc">Cada fecha se desbloquea a medianoche (hora de Colombia). Puedes abrir un sobre nuevo por día y volver a leer los anteriores. ¿Tienes curiosidad? Toca un candado y mira cuánto falta.</p>
+        </div>
+        <div class="progress-card" aria-live="polite">
+          <div class="progress-heart" aria-hidden="true">♥</div>
+          <div><p class="progress-label">Recuerdos abiertos</p><strong id="progress-count">0 <span>/ 31</span></strong></div>
+          <div class="progress-track"><div id="progress-bar"></div></div>
+        </div>
+      </div>
+      <div id="preview-banner" class="preview-banner" hidden>✦ Vista previa: puedes abrir todos los sobres para revisar los textos.</div>
+      <div class="countdown-banner" aria-label="Cuenta regresiva para el siguiente sobre">
+        <div class="countdown-decoration" aria-hidden="true">♡</div>
+        <div class="countdown-copy">
+          <p id="countdown-title" class="countdown-heading">La magia empieza pronto...</p>
+          <strong id="countdown-time" class="countdown-clock" role="timer">Calculando...</strong>
+          <p id="countdown-hint" class="countdown-hint">Un pequeño regalo para mi flaquita.</p>
+        </div>
+      </div>
+      <div id="calendar-grid" class="calendar-grid" aria-label="Calendario de adviento de 31 días"></div>
+      <div class="calendar-footnote"><span aria-hidden="true">♡</span> No importa cuántos días pasen; este rinconcito siempre será tuyo.</div>
+    </section>
+
+    <section class="end-note wrap">
+      <div class="end-note-decoration" aria-hidden="true">✧ &nbsp; ♡ &nbsp; ✧</div>
+      <p>Para Luisa, mi flaquita, mi niña, mi amor.</p>
+      <h2>Qué suerte tan linda <em>coincidir contigo.</em></h2>
+      <span>Siempre con cariño ♡</span>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><span>Un regalo hecho a mano, con código y con amor.</span><span>Diciembre 2026 ♡</span></footer>
+
+  <dialog id="surprise-dialog" class="surprise-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="close-button" id="dialog-close" type="button" aria-label="Cerrar sorpresa">×</button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>

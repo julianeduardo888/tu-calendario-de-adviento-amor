@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Mi taller de sorpresas · Luisa ♡</title>
+  <style>
+    :root { --vino:#6e1d3d; --vino2:#8e3557; --rosa:#d98ba5; --rosa-palido:#f8dce5; --fondo:#fff8f8; --tinta:#4c2031; --borde:#ead3d9; --blanco:#fff; }
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 10% 0%,#f8dce5 0,transparent 36%),var(--fondo);color:var(--tinta);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+    header{background:linear-gradient(115deg,#6e1d3d,#9f5570);color:white;padding:27px 22px;box-shadow:0 8px 30px #6e1d3d21}
+    .wrap{max-width:1160px;margin:auto}
+    header h1{font-family:Georgia,serif;font-size:clamp(25px,4vw,38px);line-height:1.2;margin:3px 0 10px;font-weight:normal}
+    header p{margin:0;max-width:690px;color:#ffe6ec}
+    main{padding:25px 18px 60px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:21px}
+    button,.btn{border:0;border-radius:13px;padding:12px 17px;font:inherit;font-weight:700;cursor:pointer;transition:transform .15s,background .15s}
+    button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #d98ba5;outline-offset:3px}
+    button:hover{transform:translateY(-1px)}.primary{background:var(--vino);color:white}.primary:hover{background:var(--vino2)}
+    .secondary{background:#f5e4e9;color:var(--vino)}.ghost{background:white;border:1px solid var(--borde);color:var(--vino)}
+    .chip{display:inline-flex;align-items:center;gap:5px;background:white;border:1px solid var(--borde);border-radius:99px;padding:7px 12px;color:#855066;font-size:13px;font-weight:650}
+    .layout{display:grid;grid-template-columns:minmax(190px,260px) minmax(320px,1fr) minmax(260px,310px);gap:18px;align-items:start}
+    .panel{background:white;border:1px solid var(--borde);border-radius:20px;box-shadow:0 9px 26px #6e1d3d0c;overflow:hidden}.panel-inner{padding:20px}
+    h2{font-family:Georgia,serif;color:var(--vino);font-size:24px;font-weight:normal;margin:0 0 8px}
+    h3{font-family:Georgia,serif;color:var(--vino);font-size:21px;font-weight:normal;margin:0 0 8px}
+    .hint,.muted{color:#896675;font-size:13px}.hint{margin:0 0 16px}
+    .day-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+    .day-button{min-height:54px;border:1px solid #edd1dc;background:#fff6f8;color:var(--vino);padding:7px 2px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+    .day-button.active{background:var(--vino);border-color:var(--vino);color:white}.day-button span{font-size:19px;line-height:1.1}.day-button small{font-size:11px}
+    label{display:block;font-weight:750;color:#67243f;margin:16px 0 6px;font-size:14px}
+    input[type=text],input[type=url],select,textarea{width:100%;background:#fffdfd;border:1px solid #dfbcc9;border-radius:11px;padding:12px 13px;color:#442031;font:inherit;outline:none}
+    textarea{resize:vertical;min-height:190px;line-height:1.7}input:focus,select:focus,textarea:focus{border-color:var(--vino)}
+    .field-row{display:grid;grid-template-columns:minmax(0,1fr) 105px;gap:12px}.field-row label{margin-top:13px}
+    .extras{padding:14px 16px 16px;border:1px dashed #deb4c2;background:#fff8fa;border-radius:14px;margin-top:18px}
+    .extras label:first-of-type{margin-top:0}.extras textarea{min-height:90px}.hide{display:none!important}
+    .note{background:#fff2e7;border:1px solid #f2d5b7;padding:12px 14px;border-radius:12px;font-size:13px;color:#845329;margin:18px 0 0}
+    .preview{background:linear-gradient(160deg,#fff7fa,#fff);border:1px solid #edcdda;padding:23px 17px;text-align:center;border-radius:16px;margin-top:14px;min-height:250px}
+    .preview-icon{font-size:40px}.preview-label{color:#985b73;font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-top:7px}
+    .preview-title{font:normal 26px Georgia,serif;color:var(--vino);margin:13px 0}.preview-message{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.8;color:#75475b}
+    .preview-media{display:block;max-width:100%;border-radius:9px;margin:13px auto}
+    .step{display:flex;gap:9px;align-items:flex-start;margin:10px 0;color:#72475a;font-size:14px}.step b{flex:none;display:grid;place-items:center;border-radius:99px;background:var(--rosa-palido);width:23px;height:23px;font-size:12px;color:var(--vino)}
+    .small-code{background:#f9eaf0;padding:2px 5px;border-radius:4px;font-size:12px;overflow-wrap:anywhere}
+    .notice{border:1px solid #e4bdca;background:#fffbfc;border-radius:16px;padding:16px 19px;margin-top:18px;font-size:14px}
+    .notice strong{color:var(--vino)}.notice p{margin:7px 0 0}
+    #load-error{display:none;background:#fff1ee;border:1px solid #d99a9a;color:#8b3333;padding:20px;border-radius:16px;margin-top:20px}
+    .footer-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}
+    .check{display:flex;gap:9px;align-items:center;margin:15px 0 0;font-weight:600;color:#76475b;font-size:14px}
+    .check input{accent-color:var(--vino);height:18px;width:18px}
+    @media(max-width:1050px){.layout{grid-template-columns:220px 1fr}.side{grid-column:1/-1}.side .panel-inner{display:grid;grid-template-columns:1fr 1fr;gap:24px}}
+    @media(max-width:660px){main{padding:17px 12px 45px}.layout{display:flex;flex-direction:column}.layout>.panel{width:100%}.side .panel-inner{display:block}.day-list{grid-template-columns:repeat(8,minmax(0,1fr))}.day-button{min-height:48px}.day-button span{font-size:17px}.day-button small{font-size:10px}.panel-inner{padding:16px}.toolbar{gap:7px}.toolbar button{flex:1}.field-row{grid-template-columns:minmax(0,1fr) 90px}}
+    @media(max-width:400px){.day-list{grid-template-columns:repeat(6,minmax(0,1fr))}}
+  </style>
+  <!-- Este archivo es un taller de uso personal. No debe publicarse en GitHub Pages. -->
+  <script src="data.js"></script>
+</head>
+<body>
+  <header><div class="wrap"><div>💌 TALLER PRIVADO DE SORPRESAS</div><h1>Los 31 sobres de Luisa ♡</h1><p>Escribe tus propios recuerdos sin tocar el código del calendario. Edita un poquito hoy, otro mañana y exporta cuando estés listo.</p></div></header>
+  <main class="wrap">
+    <div id="load-error">No pude encontrar <b>data.js</b>. Abre este editor desde la misma carpeta en la que están <b>index.html</b> y <b>data.js</b>.</div>
+    <div id="app" hidden>
+      <div class="toolbar">
+        <button type="button" class="primary" id="download">⬇ Descargar mi data.js actualizado</button>
+        <span class="chip" id="saved-status" role="status">♡ Borrador listo</span>
+        <button type="button" class="ghost" id="reset">Restaurar desde data.js</button>
+      </div>
+      <div class="layout">
+        <section class="panel"><div class="panel-inner">
+          <h2>Escoge un día</h2><p class="hint">Toca el número del sobre que quieras cambiar.</p><div id="days" class="day-list"></div>
+          <p class="note">Los cambios se guardan como borrador en este navegador, pero <b>no actualizan GitHub solos</b>. Debes descargar el nuevo archivo y subirlo.</p>
+        </div></section>
+        <section class="panel"><div class="panel-inner">
+          <h2 id="heading">Sobre 01</h2><p class="hint">Escribe aquí lo que quieres que tu flaquita vea cuando lo abra.</p>
+          <div class="field-row">
+            <div><label for="type">Tipo de sorpresa</label><select id="type"><option value="carta">💌 Carta / mensaje</option><option value="foto">📸 Fotografía</option><option value="audio">🎙️ Audio</option><option value="video">🎬 Video</option><option value="cancion">🎵 Canción / playlist</option><option value="cupon">🎟️ Cupón especial</option><option value="sorpresa">💗 Sorpresa secreta</option><option value="juego">🎲 Juego</option></select></div>
+            <div><label for="icon">Emoji</label><input id="icon" type="text" maxlength="8" placeholder="💌" /></div>
+          </div>
+          <label for="title">Título del sobre</label><input id="title" type="text" maxlength="140" placeholder="Una cartica para ti, mi flaquita" />
+          <label for="message">Mensaje para Luisa</label><textarea id="message" rows="9" placeholder="Mi niña preciosa...&#10;&#10;Hoy quiero contarte algo..."></textarea>
+          <div class="extras hide" id="media-fields"><label for="media">Ruta de tu archivo</label><input id="media" type="text" placeholder="assets/fotos/dia-03.jpg"/><p class="hint" id="media-hint">Primero copia el archivo en la carpeta correspondiente de assets.</p></div>
+          <div class="extras hide" id="link-fields"><label for="link">Enlace a la canción o playlist</label><input id="link" type="url" placeholder="https://open.spotify.com/..." /><p class="hint">Copia el enlace completo de Spotify, YouTube u otra plataforma.</p></div>
+          <div class="extras hide" id="coupon-fields"><label for="coupon">Texto del cupón que verá Luisa</label><input id="coupon" type="text" maxlength="120" placeholder="VALE POR UNA CITA CONTIGO ♡" /></div>
+          <div class="extras hide" id="secret-fields"><label for="secret">Mensaje secreto (aparece después de tocar un botón)</label><textarea id="secret" rows="3" placeholder="Mi sorpresa favorita eres tú ♡"></textarea></div>
+          <div class="extras hide" id="game-fields"><label for="game">Modalidad del juego</label><select id="game"><option value="opciones">Opciones para elegir</option><option value="corazones">Juego de los cinco corazones</option></select><div id="choices-fields"><label for="choices">Opciones (una por línea)</label><textarea id="choices" rows="4" placeholder="Helado y caminata 🍦&#10;Película y abrazos 🍿&#10;Nuestra próxima aventura 💗"></textarea></div></div>
+          <div class="footer-actions"><button type="button" class="secondary" id="prev">← Día anterior</button><button type="button" class="secondary" id="next">Siguiente día →</button></div>
+        </div></section>
+        <aside class="side"><section class="panel"><div class="panel-inner">
+          <div><h3>Vista previa ♡</h3><p class="hint">Así se verá el contenido principal del sobre. Aquí puedes revisarlo sin esperar a diciembre.</p><div class="preview"><div class="preview-icon" id="preview-icon"></div><div class="preview-label" id="preview-day"></div><div class="preview-title" id="preview-title"></div><div class="preview-message" id="preview-message"></div><div id="preview-extra" class="muted"></div></div></div>
+          <div><h3 style="margin-top:18px">Cómo publicarlo</h3>
+            <div class="step"><b>1</b><span>Escribe y cambia los sobres que quieras.</span></div>
+            <div class="step"><b>2</b><span>Presiona <b>Descargar mi data.js actualizado</b>.</span></div>
+            <div class="step"><b>3</b><span>En GitHub, reemplaza el archivo <code class="small-code">data.js</code> por el nuevo y guarda los cambios.</span></div>
+            <div class="step"><b>4</b><span>Si agregas fotos, audios o videos, también súbelos a <code class="small-code">assets/</code>.</span></div>
+          </div>
+        </div></section></aside>
+      </div>
+      <div class="notice"><strong>🔒 Esto es importante para tu sorpresa:</strong><p>Este editor es para ti: <b>no subas editar-sobres.html a GitHub</b>. Cuando publiques <code>data.js</code>, su contenido será accesible técnicamente incluso si los sobres están cerrados. Puedes dejar sorpresas pendientes y subir sus textos o archivos más adelante, antes de su fecha de apertura.</p></div>
+    </div>
+  </main>
+  <script>
+  (() => {
+    'use strict';
+    const original = window.CALENDARIO;
+    const byId = id => document.getElementById(id);
+    if (!original || !Array.isArray(original.dias) || original.dias.length !== 31) { byId('load-error').style.display='block'; return; }
+    const base = structuredClone ? structuredClone(original) : JSON.parse(JSON.stringify(original));
+    const storage = 'luisa-editor-borrador-v1-' + original.anio;
+    let data = JSON.parse(JSON.stringify(base));
+    try {
+      const saved = JSON.parse(localStorage.getItem(storage) || 'null');
+      if (saved && Array.isArray(saved.dias) && saved.dias.length === 31) data = saved;
+    } catch (_) {}
+    const $ = byId;
+    let index = 0;
+    const fields = ['type','icon','title','message','media','link','coupon','secret','game','choices'];
+    const controls = Object.fromEntries(fields.map(id=>[id,$(id)]));
+    function stateText(s) { $('saved-status').textContent = s; }
+    function persist() {
+      try { localStorage.setItem(storage, JSON.stringify(data)); stateText('♡ Borrador guardado en este navegador'); }
+      catch (_) { stateText('⚠ Descarga data.js para guardar tus cambios'); }
+    }
+    function optionsText(arr) { return Array.isArray(arr) ? arr.join('\n') : ''; }
+    function populate() {
+      const item = data.dias[index];
+      $('heading').textContent = `Sobre ${String(item.dia).padStart(2,'0')} · ${item.icono || '💌'}`;
+      controls.type.value = item.tipo || 'carta';
+      controls.icon.value = item.icono || '';
+      controls.title.value = item.titulo || '';
+      controls.message.value = item.mensaje || '';
+      controls.media.value = item.media || '';
+      controls.link.value = item.enlace || '';
+      controls.secret.value = item.secreto || '';
+      controls.coupon.value = item.cupon || '';
+      controls.game.value = item.juego === 'corazones' ? 'corazones' : 'opciones';
+      controls.choices.value = optionsText(item.opciones);
+      $('prev').disabled = index === 0;
+      $('next').disabled = index === 30;
+      showFields(); renderDays(); preview();
+    }
+    function showFields() {
+      const type = controls.type.value;
+      $('media-fields').classList.toggle('hide', !['foto','audio','video'].includes(type));
+      $('link-fields').classList.toggle('hide', type !== 'cancion');
+      $('secret-fields').classList.toggle('hide', type !== 'sorpresa');
+      $('coupon-fields').classList.toggle('hide', type !== 'cupon');
+      $('game-fields').classList.toggle('hide', type !== 'juego');
+      $('choices-fields').classList.toggle('hide', controls.game.value === 'corazones');
+      controls.media.placeholder = type === 'video' ? 'assets/videos/dia-22.mp4' : type === 'audio' ? 'assets/audios/dia-12.mp3' : 'assets/fotos/dia-03.jpg';
+      $('media-hint').textContent = type === 'video' ? 'Pon tu video en assets/videos/ y escribe la misma ruta aquí.' : type === 'audio' ? 'Pon tu audio en assets/audios/ y escribe la misma ruta aquí.' : 'Pon tu foto en assets/fotos/ y escribe la misma ruta aquí.';
+    }
+    function update() {
+      const item = data.dias[index];
+      item.tipo = controls.type.value;
+      item.icono = controls.icon.value.trim() || '💌';
+      item.titulo = controls.title.value;
+      item.mensaje = controls.message.value;
+      delete item.media; delete item.enlace; delete item.cupon; delete item.secreto; delete item.juego; delete item.opciones;
+      if (['foto','audio','video'].includes(item.tipo)) item.media = controls.media.value.trim();
+      if (item.tipo === 'cancion') item.enlace = controls.link.value.trim();
+      if (item.tipo === 'cupon') item.cupon = controls.coupon.value.trim();
+      if (item.tipo === 'sorpresa') item.secreto = controls.secret.value;
+      if (item.tipo === 'juego') {
+        if (controls.game.value === 'corazones') item.juego='corazones';
+        else item.opciones = controls.choices.value.split(/\r?\n/).map(t=>t.trim()).filter(Boolean);
+      }
+      showFields(); renderDays(); preview(); persist();
+      $('heading').textContent = `Sobre ${String(item.dia).padStart(2,'0')} · ${item.icono}`;
+    }
+    function renderDays() {
+      const nodes = $('days').querySelectorAll('button');
+      nodes.forEach((btn,n) => {
+        btn.classList.toggle('active', n===index);
+        btn.setAttribute('aria-pressed',String(n===index));
+        btn.querySelector('span').textContent = data.dias[n].icono || '💌';
+      });
+    }
+    function preview() {
+      const item = data.dias[index];
+      $('preview-icon').textContent=item.icono || '💌';
+      $('preview-day').textContent=`Día ${String(item.dia).padStart(2,'0')} · Solo para Luisa`;
+      $('preview-title').textContent=item.titulo || '(Aún sin título)';
+      $('preview-message').textContent=item.mensaje || '(Aquí irá tu mensaje para Luisa)';
+      const extra=$('preview-extra'); extra.replaceChildren();
+      if (item.media) {
+        if (item.tipo==='foto') { const img=document.createElement('img');img.className='preview-media';img.alt='Foto del sobre';img.src=item.media; img.onerror=()=>img.replaceWith(document.createTextNode('📷 Revisa que la foto exista en la ruta escrita.'));extra.append(img); }
+        else extra.textContent=`📎 Archivo: ${item.media}`;
+      } else if (['foto','audio','video'].includes(item.tipo)) extra.textContent='📎 Todavía falta añadir el archivo.';
+      if (item.tipo==='cancion') extra.textContent=item.enlace ? '🎵 Incluye un enlace musical' : '🎵 Todavía falta añadir el enlace.';
+      if (item.tipo==='sorpresa') extra.textContent='💗 Al tocar el botón secreto, se mostrará: ' + (item.secreto || '...');
+      if (item.tipo==='juego') extra.textContent=item.juego==='corazones'?'💕 Juego de cinco besitos':`🎲 ${item.opciones?.length || 0} opciones`;
+      if (item.tipo==='cupon') extra.textContent='🎟️ ' + (item.cupon || (item.dia===25 ? 'VALE POR UN ABRAZO ENORME ♡' : 'VALE POR UNA CITA CONTIGO ♡'));
+    }
+    data.dias.forEach((item,n)=>{
+      const btn=document.createElement('button');btn.type='button';btn.className='day-button';
+      btn.innerHTML=`<span></span><small>${String(item.dia).padStart(2,'0')}</small>`;
+      btn.setAttribute('aria-label',`Editar sobre ${item.dia}`);
+      btn.addEventListener('click',()=>{index=n;populate();if(innerWidth<661) $('heading').scrollIntoView({behavior:'smooth',block:'start'});});
+      $('days').append(btn);
+    });
+    fields.forEach(key=>controls[key].addEventListener(key==='type'||key==='game'?'change':'input',update));
+    $('prev').addEventListener('click',()=>{ if (index>0) {index--; populate();} });
+    $('next').addEventListener('click',()=>{ if (index<30) {index++; populate();} });
+    $('reset').addEventListener('click',()=>{
+      if(!confirm('¿Descartar el borrador de este navegador y volver al contenido actual de data.js?'))return;
+      data=JSON.parse(JSON.stringify(base));
+      try{localStorage.removeItem(storage);}catch(_){}
+      index=0;populate();stateText('♡ Restaurado desde data.js');
+    });
+    $('download').addEventListener('click',()=>{
+      update();
+      const js='/* Mensajes personalizados para Luisa ♡ · Edita con editar-sobres.html */\nwindow.CALENDARIO = '+JSON.stringify(data,null,2)+';\n';
+      const url=URL.createObjectURL(new Blob([js],{type:'text/javascript;charset=utf-8'}));
+      const a=document.createElement('a');a.href=url;a.download='data.js';document.body.append(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),2000);
+      stateText('✅ Archivo descargado · ahora súbelo a GitHub');
+    });
+    $('app').hidden=false;populate();
+  })();
+  </script>
+</body>
+</html>
