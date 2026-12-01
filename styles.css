@@ -216,3 +216,134 @@ h2 { font-size: clamp(38px, 4.2vw, 59px); letter-spacing: -.045em; color: var(--
 }
 @media (max-width: 370px) { .brand-side { display: none; } .envelope { transform: rotate(7deg) scale(.72); } .calendar-grid { gap: 6px; } .day-card .day-number { font-size: 26px; } }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; } }
+
+/* =============================================================
+   LUISA · AJUSTE RESPONSIVE V4
+   Solo cambia la presentación. No modifica textos, fechas ni sobres.
+   ============================================================= */
+
+/* Los brillos del fondo no deben provocar desplazamiento horizontal. */
+html { overflow-x: clip; }
+body { overflow-x: clip; }
+
+/* Evitar que los textos largos rompan columnas o tarjetas. */
+.hero-copy, .countdown-copy, .section-top > div, .dialog-inner, .interaction-zone {
+  min-width: 0;
+}
+.hero-subtitle, .section-desc, .dialog-message, .dialog-title,
+.dialog-signature, .waiting-digits, .countdown-clock, .message-large {
+  overflow-wrap: break-word;
+}
+
+/* Diálogo: limitarlo al ancho REAL de la pantalla de cada teléfono. */
+.surprise-dialog {
+  width: calc(100vw - 24px);
+  max-width: 520px;
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  inset-inline: 0;
+  overflow: hidden;
+}
+.dialog-inner {
+  max-height: calc(100vh - 26px);
+  max-height: calc(100dvh - 26px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.dialog-media, .dialog-inner audio, .dialog-inner video {
+  max-width: 100%;
+}
+.dialog-media { height: auto; object-fit: contain; }
+.close-button { z-index: 3; }
+
+@media (min-width: 551px) and (max-width: 700px) {
+  .calendar-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .day-card { min-height: 105px; }
+  .day-card .day-mark { font-size: 9px; letter-spacing: .04em; }
+}
+
+@media (max-width: 550px) {
+  .wrap { width: calc(100% - 28px); }
+  .site-header { height: 66px; }
+  .brand { font-size: 27px; }
+  .brand-side { font-size: 10px; }
+
+  .hero { gap: 0; padding-top: 39px; padding-bottom: 18px; }
+  .hero h1 { font-size: clamp(45px, 11.7vw, 63px); line-height: 1.09; }
+  .hero-subtitle { font-size: 15px; line-height: 1.7; max-width: 390px; }
+  .hero-actions { gap: 10px; }
+  .hero-actions .btn { min-height: 48px; width: min(100%, 310px); padding: 14px 18px; }
+  .hero-signature { margin-top: 27px; }
+  .hero-visual { max-width: 390px; }
+  .side-label { font-size: 12px; right: 5px; }
+
+  .message-band { padding: 28px 21px; gap: 10px; }
+  .message-small { line-height: 1.5; }
+  .message-large { font-size: clamp(18px, 5vw, 22px); line-height: 1.47; }
+  .band-heart { flex-shrink: 0; font-size: 33px; }
+
+  .calendar-section { padding-top: 64px; padding-bottom: 72px; }
+  .section-top { margin-bottom: 24px; }
+  .section-top h2 { font-size: clamp(34px, 9.8vw, 43px); }
+  .section-desc { font-size: 14px; line-height: 1.7; }
+  .progress-card { min-width: 0; padding: 16px; }
+  .progress-label { font-size: 10px; }
+  .progress-card strong { font-size: 25px; }
+
+  .countdown-banner { padding: 18px 15px; gap: 12px; align-items: flex-start; margin-bottom: 24px; }
+  .countdown-decoration { width: 44px; flex-basis: 44px; height: 44px; font-size: 28px; }
+  .countdown-heading { font-size: 13px; line-height: 1.5; }
+  .countdown-clock { font-size: clamp(20px, 5.5vw, 26px); line-height: 1.3; }
+  .countdown-hint { font-size: 12px; }
+
+  /* Tres sobres por fila hacen los números y estados legibles al tacto. */
+  .calendar-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
+  .day-card { aspect-ratio: 0.93; min-height: 106px; padding: 13px 5px 11px; gap: 8px; border-radius: 13px; }
+  .day-card .day-number { font-size: clamp(31px, 9vw, 39px); }
+  .day-card .day-icon { font-size: 21px; }
+  .day-card .day-mark { font-size: 9px; line-height: 1.25; letter-spacing: .025em; text-align: center; white-space: normal; overflow-wrap: anywhere; }
+  .day-card::before { inset: 6px; border-radius: 9px; }
+  .calendar-footnote { margin-top: 28px; line-height: 1.7; }
+
+  .surprise-dialog { border-radius: 18px; }
+  .dialog-inner { padding: 45px 19px 28px; }
+  .close-button { width: 44px; height: 44px; top: 8px; right: 9px; }
+  .dialog-icon { width: 66px; height: 66px; font-size: 29px; margin-top: 3px; margin-bottom: 16px; }
+  .dialog-title { font-size: clamp(27px, 7.6vw, 36px); }
+  .dialog-message { font-size: 15px; line-height: 1.74; }
+  .waiting-timer { padding: 17px 10px; }
+  .waiting-digits { font-size: clamp(19px, 6vw, 30px); }
+  .interaction-zone { padding: 15px 12px; }
+  .interaction-zone button { min-height: 44px; max-width: 100%; white-space: normal; }
+  .coupon { padding: 16px 10px; font-size: 20px; }
+  .end-note { padding: 44px 18px; }
+  .end-note h2 { font-size: clamp(29px, 8vw, 37px); }
+}
+
+@media (max-width: 365px) {
+  .brand-side { display: none; }
+  .eyebrow { letter-spacing: .1em; }
+  .hero h1 { font-size: 45px; }
+  .hero-visual { min-height: 338px; }
+  .visual-circle { width: 270px; height: 270px; left: calc(50% - 135px); }
+  .polaroid { transform: rotate(-10deg) scale(.67); }
+  .envelope { top: 150px; transform: rotate(7deg) scale(.73); }
+  .side-label { bottom: 0; font-size: 11px; }
+  .calendar-grid { gap: 8px; }
+  .day-card { min-height: 103px; gap: 7px; padding-inline: 2px; }
+  .day-card .day-mark { font-size: 8.5px; letter-spacing: 0; }
+  .countdown-decoration { display: none; }
+  .countdown-banner { padding: 17px; }
+  .dialog-inner { padding-inline: 15px; }
+}
+
+/* En móviles, los brillos absolutos creaban un ancho invisible extra
+   y podían desplazar las ventanas modales fuera de la pantalla. */
+@media (max-width: 780px) {
+  .page-glow { display: none; }
+  body {
+    background: radial-gradient(circle at 95% 3%, rgba(248,220,229,.48), transparent 300px), var(--cream);
+  }
+}
