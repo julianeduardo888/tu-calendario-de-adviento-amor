@@ -75,10 +75,11 @@ window.CALENDARIO = {
     },
     {
       "dia": 9,
-      "icono": "🫶",
-      "tipo": "carta",
+      "icono": "📸",
+      "tipo": "foto",
       "titulo": "Lo bonito está en lo pequeño",
-      "mensaje": "A veces la felicidad cabe en una conversación, un saludo, una bobadita que nos hace reír o un ratito juntos. Contigo quiero aprender a cuidar también esos detalles, porque de ahí salen los recuerdos más bonitos."
+      "mensaje": "Mi flaquita preciosa, no creo que te imagines lo que siento cada vez que veo el llaverito que te regalé junto a tus llaves. 🥹❤️ Puede parecer un detalle pequeñito, pero para mí significa muchísimo. Recuerdo lo feliz que me hizo regalártelo, pero lo que de verdad me derritió el corazón fue darme cuenta de que lo estabas usando. No sabes lo bonito que se siente ver que algo que te di con tanto cariño ahora forma parte de tu día a día. Son esas cositas tan sencillas las que me hacen sonreír como un bobito y quererte cada día un poquito más. ❤️",
+      "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (84).jpeg"
     },
     {
       "dia": 10,
@@ -100,7 +101,7 @@ window.CALENDARIO = {
       "icono": "💌",
       "tipo": "foto",
       "titulo": "Un pequeño recuerdo",
-      "mensaje": "Cuerdas cuando subimos monserrate y fuimos a tu casa para arruncharnos???\n\nEsa fue la primera vez que nos arrunchamos los dos y nos quedamos dormidos, eso fue lo mejor de todo",
+      "mensaje": "¿Te acuerdas, mi flaquita preciosa, de aquel día que subimos a Monserrate y después fuimos a tu casita a arruncharnos? 🥹❤️\n\nEse día lo guardo con muchísimo cariño en mi corazón, porque fue la primera vez que nos arrunchamos los dos y terminamos quedándonos dormiditos juntos. 🥺💕 Y aunque parezca algo tan sencillo, para mí fue uno de los momentos más bonitos que he vivido contigo.\n\nNo sabes lo feliz y tranquilo que me sentí teniéndote cerquita, abrazándote y sintiendo tu calorcito. Lo mejor de todo fue que no necesitábamos hacer nada especial, simplemente estar junticos era suficiente. ❤️\n\nOjalá la vida nos regale muchísimos más momentos así, mi niña, porque si hay un lugar donde me encanta estar, es entre tus bracitos. 🫶🏻💕",
       "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (101).jpeg"
     },
     {
@@ -109,14 +110,14 @@ window.CALENDARIO = {
       "tipo": "sorpresa",
       "titulo": "Un corazón escondido",
       "mensaje": "A veces una sorpresa no tiene que ser gigante para tener muchísimo amor. Toca el botón para descubrir el mensajito secreto de hoy.",
-      "secreto": "La sorpresa más bonita de estos meses ha sido conocerte, luisa. Qué lindo es tenerte en mi vida y poder llamarte mi amor, mi flaquita, mi niña preciosa. ♡"
+      "secreto": "Mi flaquita preciosa, 🥹❤️ si hay algo que tengo clarito es que la sorpresa más bonita que me han regalado estos meses ha sido conocerte a ti, Luisa. 💕\n\nQuién iba a imaginar que llegarías a mi vida y que, en tan poquito tiempo, te convertirías en alguien tan especial para mí. No sabes lo bonito que se siente tenerte a mi lado, compartir momentos contigo, hacerte reír y seguir descubriendo esas cositas que te hacen tan única. 🥺❤️\n\nY ¿sabes qué es de lo que más me gusta? Poder llamarte **mi amor, mi flaquita, mi niña preciosa**, y saber que detrás de cada uno de esos apodos hay un cariño enorme que crece cada día.\n\nTal vez apenas estamos comenzando nuestra historia, pero qué bonito es pensar en todos los recuerdos que todavía nos faltan por crear junticos.\n\n**Gracias por llegar a mi vida, mi niña. No sabes lo feliz que me hace que seas tú.** ❤️🫶🏻"
     },
     {
       "dia": 14,
       "icono": "📝",
       "tipo": "carta",
       "titulo": "Una carta sin motivo especial",
-      "mensaje": "No necesito una fecha importante para recordarte cuánto me gusta tenerte en mi vida. Si hoy fue un día pesado, ojalá estas palabras te den un poquito de calma. Aquí tienes un abrazo enorme, mi preciosa."
+      "mensaje": "Mi flaquita preciosa, 🥹❤️ no necesito una fecha especial para recordarte lo mucho que me encanta tenerte en mi vida y lo feliz que me hace tenerte a mi ladito. 💕\n\nNo sé cómo estuvo tu día, mi niña, pero si fue uno de esos días pesaditos, espero que estas palabritas te saquen una sonrisita y te den un poquito de tranquilidad. 🥺\n\nQuisiera estar ahí para darte un abrazo bien apretadito, de esos que no dan ganas de soltar, y llenarte de besitos. 🫂❤️\n\n**Te mereces puras cositas bonitas, mi amor, y espero poder ser una de esas personitas que hagan tus días mucho más felices.** ❤️🫶🏻"
     },
     {
       "dia": 15,
@@ -130,7 +131,7 @@ window.CALENDARIO = {
       "icono": "🌸",
       "tipo": "carta",
       "titulo": "Lo que me gusta de conocerte",
-      "mensaje": "Me encanta que todavía haya tantas cosas por descubrir de ti: historias que no me has contado, canciones que te gustan, sueños que tienes y detalles que iré aprendiendo. No quiero correr; quiero disfrutar cada capítulo."
+      "mensaje": "Mi flaquita preciosa, 🥹❤️ ¿sabes qué es algo que me encanta de nosotros? Que todavía tengo muchísimas cositas por descubrir de ti. Tus historias, tus canciones favoritas, tus sueños y hasta esos pequeños detalles que te hacen tan especial. 💕\n\nMe emociona pensar en todo lo que todavía me falta conocer de mi niña y en los recuerdos que vamos a crear junticos. 🥺❤️\n\nY ¿sabes qué, mi amor? No tengo afán, porque quiero disfrutar cada momentico contigo, conocerte poquito a poquito y seguir enamorándome de cada nueva cosita que descubra de ti. ❤️🫶🏻"
     },
     {
       "dia": 17,
@@ -145,7 +146,7 @@ window.CALENDARIO = {
       "icono": "📷",
       "tipo": "foto",
       "titulo": "Un día que quiero repetir",
-      "mensaje": "Aquí quiero poner una foto de uno de esos días contigo que valdría la pena repetir mil veces. Y escribirte la parte que tal vez no te dije o lo feliz que fui compartiéndolo contigo.",
+      "mensaje": "Mi flaquita preciosa, 🥹❤️ hay días contigo que quisiera guardar para siempre, y este es uno de esos momenticos que repetiría mil veces sin pensarlo. 💕\n\nNo sé si te lo dije en ese momento, mi niña, pero fui demasiado feliz compartiendo ese ratito contigo. Me encanta cómo logras que hasta los momentos más sencillitos se conviertan en recuerdos tan bonitos. 🥺❤️\n\nY si pudiera regresar el tiempo, volvería a elegir ese mismo día, ese mismo lugar y, sobre todo, **volvería a elegir vivirlo contigo, mi amor.** ❤️🫶🏻",
       "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (64).jpeg"
     },
     {
@@ -198,7 +199,7 @@ window.CALENDARIO = {
       "icono": "🎁",
       "tipo": "cupon",
       "titulo": "Feliz Navidad, mi amor",
-      "mensaje": "Feliz Navidad, Luisa. Hoy te regalo un cupón por un abrazo larguísimo y un plan bonito que planearemos juntos. Gracias por ser parte de este diciembre tan especial para mí.",
+      "mensaje": "¡Feliz Navidad, mi flaquita preciosa! 🎄🥹❤️\n\nQué bonito es poder compartir esta época contigo, mi niña. No sabes lo feliz que me hace tenerte en mi vida y saber que eres parte de este diciembre tan especial para mí. 💕\n\nHoy quiero regalarte un cupón por un abrazo larguísimo, de esos que no dan ganas de soltar, y una cita bonita que planearemos junticos. 🥺❤️\n\n**Gracias por llegar a mi vida, mi amor. Ojalá esta sea la primera de muchas Navidades que podamos compartir juntos.** 🎁❤️🫶🏻",
       "cupon": "Tú solo ponte preciosa, que yo me encargo de todo."
     },
     {
@@ -206,7 +207,7 @@ window.CALENDARIO = {
       "icono": "❓",
       "tipo": "juego",
       "titulo": "Una pregunta de nosotros",
-      "mensaje": "Mi flaquita, si tuvieras que guardar uno solo de nuestros momentos en una cajita para abrirla en diez años, ¿cuál elegirías? No hay respuesta correcta: quiero saber cuál vive más bonito en tu corazón.",
+      "mensaje": "Mi flaquita preciosa, 🥹❤️ imagínate que tuviéramos una cajita mágica donde pudiéramos guardar uno de nuestros recuerdos para volver a vivirlo dentro de diez años. 💕\n\nSi tuvieras que escoger un solo momentico de los que hemos compartido, ¿cuál guardarías, mi niña? 🥺❤️\n\nNo hay respuestas buenas ni malas, mi amor. Solo quiero saber cuál de nuestros recuerdos tiene un lugarcito más especial en tu corazón, porque me encanta conocer esas cositas que te hacen feliz. ❤️🫶🏻",
       "opciones": [
         "Nuestra primera cita 💌",
         "Una salida especial ✨",
@@ -218,28 +219,28 @@ window.CALENDARIO = {
       "icono": "☀️",
       "tipo": "carta",
       "titulo": "Por si hoy lo necesitas",
-      "mensaje": "Por si nadie te lo ha dicho hoy: eres una persona especial y mereces cosas bonitas. Confía en ti, cuídate mucho y no olvides sonreír. Aquí tienes a alguien que te piensa con muchísimo cariño."
+      "mensaje": "Mi flaquita preciosa, 🥹❤️ por si hoy nadie te lo ha recordado, quiero que sepas que eres una niña increíble, muy especial y que te mereces todas las cositas bonitas de este mundo. 💕\n\nNunca dejes de confiar en ti, mi amor, porque eres capaz de lograr muchísimas cosas. Cuídate mucho, no te exijas tanto y nunca pierdas esa sonrisita tan hermosa que me encanta. 🥺❤️\n\nY recuerda, mi niña, que **aquí tienes a alguien que te piensa con muchísimo cariño, que cree en ti y que siempre quiere verte feliz.** Te quiero muchísimo, mi preciosa. ❤️🫶🏻"
     },
     {
       "dia": 28,
       "icono": "📍",
       "tipo": "carta",
       "titulo": "Nuestros lugares especiales",
-      "mensaje": "Pronto quiero llenar esta página con los sitios que ya tienen un significado para nosotros: donde nos vimos, donde salimos, donde nos reímos. Después podremos convertirlos en un pequeño mapa de recuerdos."
+      "mensaje": "Mi flaquita preciosa, 🥹❤️ me hace ilusión pensar que pronto esta página también estará llena de esos lugares que ya significan algo para nosotros. 💕\n\nLos sitios donde nos vimos, donde salimos y donde nos reímos guardan pedacitos muy bonitos de nuestra historia. 🥺❤️\n\nY qué lindo será, mi amor, poder convertirlos después en un pequeño mapa de recuerdos, para mirar todo lo que hemos vivido junticos y sonreír al recordarlo. ❤️🫶🏻"
     },
     {
       "dia": 29,
       "icono": "🙏",
       "tipo": "carta",
       "titulo": "Gracias por este comienzo",
-      "mensaje": "Gracias por los momentos, las conversaciones y por permitirme conocerte más. Estos primeros meses han sido un comienzo muy bonito, y me emociona pensar en todo lo que aún podemos compartir."
+      "mensaje": "Mi flaquita preciosa, 🥹❤️ gracias por cada momentico que hemos compartido, por nuestras conversaciones, nuestras risas y, sobre todo, por permitirme conocerte cada día un poquito más. 💕\n\nEstos primeros meses contigo han sido demasiado bonitos, mi niña, y no sabes lo feliz que me hace pensar en todo lo que todavía nos falta por vivir junticos. 🥺❤️\n\n**Gracias por llegar a mi vida, mi amor.** Me emociona muchísimo seguir construyendo esta historia contigo, llenarla de recuerdos hermosos y seguir eligiéndote cada día, mi preciosa. ❤️🫶🏻"
     },
     {
       "dia": 30,
       "icono": "🔐",
       "tipo": "sorpresa",
       "titulo": "Una pista para mañana",
-      "mensaje": "Mañana llega la última casilla de este calendario… pero eso no significa que se terminen los detallitos. Hoy solo quiero dejarte una pista: lo mejor de este regalo no es el final, sino todo lo que todavía nos queda por vivir.",
+      "mensaje": "Mi flaquita preciosa, 🥹❤️ ¿puedes creer que mañana llegamos al último sobrecito de este calendario? Pero ¿sabes qué, mi niña? Eso no significa que se acaben los detallitos, las sorpresas ni las cositas bonitas que quiero tener contigo. 💕\n\nHoy solo quiero dejarte una pequeña pistica, mi amor: **lo más bonito de este regalo no son los 31 sobres, sino todos los recuerdos y momentos que todavía nos faltan por vivir junticos.** 🥺❤️\n\nPorque este calendario tiene un final, mi preciosa, pero yo quiero que nuestra historia apenas esté comenzando. ❤️🫶🏻",
       "secreto": "Pista secreta: mañana encontrarás una carta especial para el próximo capítulo. ♡"
     },
     {
@@ -247,7 +248,7 @@ window.CALENDARIO = {
       "icono": "❤️",
       "tipo": "carta",
       "titulo": "Nuestra última casilla, no nuestro último capítulo",
-      "mensaje": "Feliz último día del año, mi niña hermosa. Si llegaste hasta aquí, abriste 31 pedacitos de este cariño que me nace darte. Comenzamos hace poquito, y precisamente por eso me emociona tanto lo que sigue. Gracias por compartir conmigo este inicio. Mi deseo para el nuevo año es sencillo: seguir cuidándonos, riéndonos y creando recuerdos contigo. Te quiero muchísimo, Luisa. Con todo mi cariño, para mi flaquita. ♡"
+      "mensaje": "¡Feliz último día del año, mi flaquita preciosa! 🥹❤️\n\nHoy llegamos al último sobrecito de este calendario, mi niña, pero quiero que sepas que cada uno de estos 31 detallitos fue hecho con muchísimo amor y pensando en esa sonrisita tan hermosa que tienes. 💕\n\nAunque llevamos poquito tiempo junticos, has logrado convertirte en alguien demasiado especial para mí. Gracias por cada risa, cada abrazo y cada momentico bonito que compartimos este año. 🥺❤️\n\nMi mayor deseo para este nuevo año es que sigamos cuidándonos, conociéndonos, arrunchándonos y creando muchísimos recuerdos juntos.\n\n**Este calendario termina hoy, mi amor, pero espero que nuestra historia apenas esté comenzando.** ❤️\n\nTe quiero muchísimo, Luisa. Gracias por ser una de las sorpresas más bonitas de mi año. 🫶🏻💕"
     }
   ]
 };
