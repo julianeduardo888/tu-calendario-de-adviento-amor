@@ -26,7 +26,7 @@ window.CALENDARIO = {
       "tipo": "foto",
       "titulo": "Una foto que vale muchísimo",
       "mensaje": "Aquí apenas comenzaba nuestra historia, cuando todavía estábamos descubriendo lo que sentíamos el uno por el otro, sin imaginar todos los momentos bonitos que nos esperaban. Me encanta mirar esta foto y recordar aquellos primeros días, las primeras risas, los nervios y la ilusión de empezar a conocernos.\n\nQué bonito es mirar atrás y ver cómo, poquito a poquito, fuimos construyendo lo nuestro, cómo cada momento nos fue acercando más y cómo, sin darnos cuenta, empezamos a convertirnos en alguien especial en la vida del otro.\n\nY pensar que esta foto guarda apenas el comienzo de todo lo bonito que aún nos queda por vivir. ❤️",
-      "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (106).jpeg"
+      "media": "1 (106).jpeg"
     },
     {
       "dia": 4,
@@ -71,7 +71,7 @@ window.CALENDARIO = {
       "tipo": "foto",
       "titulo": "Nuestro álbum va empezando",
       "mensaje": "Esta es otra de esas fotos que me encanta mirar porque me devuelve a nuestros comienzos, a esa primera vez que te llevé flores y a la ilusión que sentía por sorprenderte y sacarte una sonrisa.\n\nQué bonito es ver cómo ha ido evolucionando nuestra historia, cómo esos primeros detalles se han convertido en recuerdos especiales y cómo, poquito a poquito, hemos ido construyendo algo tan bonito.\n\nNo necesitamos cien años de recuerdos para valorar los que ya estamos creando. Cada momento contigo tiene algo especial, y espero que esas primeras flores sean solo las primeras de muchas que pueda regalarte, porque quiero seguir conquistándote, consintiéndote y recordándote lo especial que eres para mí. ❤️🌷",
-      "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (108).jpeg"
+      "media": "1 (108).jpeg"
     },
     {
       "dia": 9,
@@ -79,7 +79,7 @@ window.CALENDARIO = {
       "tipo": "foto",
       "titulo": "Lo bonito está en lo pequeño",
       "mensaje": "Mi flaquita preciosa, no creo que te imagines lo que siento cada vez que veo el llaverito que te regalé junto a tus llaves. 🥹❤️ Puede parecer un detalle pequeñito, pero para mí significa muchísimo. Recuerdo lo feliz que me hizo regalártelo, pero lo que de verdad me derritió el corazón fue darme cuenta de que lo estabas usando. No sabes lo bonito que se siente ver que algo que te di con tanto cariño ahora forma parte de tu día a día. Son esas cositas tan sencillas las que me hacen sonreír como un bobito y quererte cada día un poquito más. ❤️",
-      "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (84).jpeg"
+      "media": "1 (84).jpeg"
     },
     {
       "dia": 10,
@@ -102,7 +102,7 @@ window.CALENDARIO = {
       "tipo": "foto",
       "titulo": "Un pequeño recuerdo",
       "mensaje": "¿Te acuerdas, mi flaquita preciosa, de aquel día que subimos a Monserrate y después fuimos a tu casita a arruncharnos? 🥹❤️\n\nEse día lo guardo con muchísimo cariño en mi corazón, porque fue la primera vez que nos arrunchamos los dos y terminamos quedándonos dormiditos juntos. 🥺💕 Y aunque parezca algo tan sencillo, para mí fue uno de los momentos más bonitos que he vivido contigo.\n\nNo sabes lo feliz y tranquilo que me sentí teniéndote cerquita, abrazándote y sintiendo tu calorcito. Lo mejor de todo fue que no necesitábamos hacer nada especial, simplemente estar junticos era suficiente. ❤️\n\nOjalá la vida nos regale muchísimos más momentos así, mi niña, porque si hay un lugar donde me encanta estar, es entre tus bracitos. 🫶🏻💕",
-      "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (101).jpeg"
+      "media": "1 (101).jpeg"
     },
     {
       "dia": 13,
@@ -147,7 +147,7 @@ window.CALENDARIO = {
       "tipo": "foto",
       "titulo": "Un día que quiero repetir",
       "mensaje": "Mi flaquita preciosa, 🥹❤️ hay días contigo que quisiera guardar para siempre, y este es uno de esos momenticos que repetiría mil veces sin pensarlo. 💕\n\nNo sé si te lo dije en ese momento, mi niña, pero fui demasiado feliz compartiendo ese ratito contigo. Me encanta cómo logras que hasta los momentos más sencillitos se conviertan en recuerdos tan bonitos. 🥺❤️\n\nY si pudiera regresar el tiempo, volvería a elegir ese mismo día, ese mismo lugar y, sobre todo, **volvería a elegir vivirlo contigo, mi amor.** ❤️🫶🏻",
-      "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (64).jpeg"
+      "media": "1 (64).jpeg"
     },
     {
       "dia": 19,
@@ -170,7 +170,7 @@ window.CALENDARIO = {
       "tipo": "foto",
       "titulo": "Otra página de nuestro álbum",
       "mensaje": "En este momento, esta es mi foto favorita de ti, y la razón es muy sencilla: porque eres tú, siendo tú misma, expresándote con esa naturalidad que tanto me encanta. Me gustan tus muequitas, tus gestos y esas pequeñas ocurrencias que me sacan una sonrisa sin que te des cuenta.\n\nNo tiene que ser una foto perfecta para ser mi favorita. Me encanta porque refleja esa esencia tuya que, poquito a poquito, me va enamorando cada vez más. ♡",
-      "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (76).jpeg"
+      "media": "1 (76).jpeg"
     },
     {
       "dia": 22,
@@ -178,7 +178,7 @@ window.CALENDARIO = {
       "tipo": "video",
       "titulo": "Un videíto de nosotros",
       "mensaje": "Quiero reunir videos, fotos y pequeños momentos que me recuerden a ti, para algún día hacer un clip con todos esos recuerdos bonitos que estamos construyendo.\n\nEste video es uno de ellos, de aquella vez que te robaste mi casa, jajaja. Me encanta guardar estas ocurrencias tuyas, porque son esos momentos espontáneos los que hacen tan especial nuestra historia.\n\nTe robaste mi casa y, de paso, también mi corazón. ♡",
-      "media": "C:\\Users\\julia\\Downloads\\calendario-luisa-con-editor-v3\\Fotos\\1 (1).mp4"
+      "media": "1 (1).mp4"
     },
     {
       "dia": 23,
