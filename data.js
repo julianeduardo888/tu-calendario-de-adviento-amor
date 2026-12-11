@@ -85,9 +85,9 @@ window.CALENDARIO = {
       "dia": 10,
       "icono": "🎟️",
       "tipo": "cupon",
-      "titulo": "Vale por una cita especial",
-      "mensaje": "Este cupón es canjeable por una cita planeada con cariño, con tiempo para ti y muchas ganas de verte sonreír. El día y el plan los elegimos juntos. No tiene fecha de vencimiento.",
-      "cupon": "Cupon para un masaje relajante."
+      "titulo": "Un día de spa para mi flaquita 💆🏻‍♀️",
+      "mensaje": "Mi flaquita preciosa, 🥹❤️ hoy quiero regalarte un día solo para ti, para que descanses, te relajes y te consientan como te mereces. 💕\n\nTú solamente tienes que escoger la fecha que más te guste, mi niña, y yo me encargo de organizar absolutamente todo lo demás. 🥺❤️\n\nQuiero que disfrutes, te olvides un ratito de las preocupaciones y te sientas muy consentida. Este regalito no tiene fecha de vencimiento, mi amor. ❤️🫶🏻",
+      "cupon": "Vale por un día de spa 💗 Tú eliges la fecha y yo me encargo de todo."
     },
     {
       "dia": 11,
