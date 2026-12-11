@@ -51,22 +51,12 @@
     return Date.UTC(config.anio, config.mes - 1, day, 5, 0, 0);
   }
 
-  function nextMidnight() {
-    const today = getDateParts();
-    return Date.UTC(today.year, today.month - 1, today.day + 1, 5, 0, 0);
-  }
-
-  function hasOpenedNewToday() {
-    const todayKey = getDateParts().key;
-    return Object.values(openedOn).some(value => value === todayKey);
-  }
-
+  // Los sobres de días pasados y el de hoy se pueden abrir sin límite.
+  // Los de días futuros siguen cerrados hasta las 00:00 (hora de Colombia).
   function stateForDay(day) {
-    if (opened.has(day)) return 'opened'; // Los anteriores se pueden releer siempre.
+    if (opened.has(day)) return 'opened';
     if (preview) return 'ready';
-    if (Date.now() < releaseAt(day)) return 'future';
-    if (hasOpenedNewToday()) return 'used'; // Máximo UN sobre nuevo por día.
-    return 'ready';
+    return Date.now() < releaseAt(day) ? 'future' : 'ready';
   }
 
   function markOpened(day) {
@@ -100,27 +90,38 @@
     if (preview) {
       statusTitle.textContent = 'Estás en la demo ♡';
       statusTime.textContent = 'Los 31 sobres están disponibles para probar';
-      statusHint.textContent = 'En el sitio real, cada sobre tiene su día y solo puedes abrir uno nuevo por fecha.';
+      statusHint.textContent = 'En la página real, los sobres se desbloquean a partir de su fecha.';
       return;
     }
+
     if (opened.size === config.dias.length) {
       statusTitle.textContent = '¡Abriste todos los sobres, mi amor! ♡';
       statusTime.textContent = '31 recuerdos para volver a visitar';
       statusHint.textContent = 'Puedes releer cualquier sorpresa cuando quieras.';
-    } else if (Date.now() < releaseAt(1)) {
-      statusTitle.textContent = 'Nuestra historia empieza el 1 de diciembre 💌';
-      statusTime.textContent = formatRemaining(releaseAt(1) - Date.now());
-      statusHint.textContent = 'A medianoche, hora de Colombia, el primer sobre estará listo para ti.';
-    } else if (hasOpenedNewToday()) {
-      statusTitle.textContent = 'Hoy ya abriste tu sorpresa, preciosa ♡';
-      statusTime.textContent = formatRemaining(nextMidnight() - Date.now());
-      statusHint.textContent = 'Este es el tiempo que falta para que puedas abrir otro sobre.';
-    } else {
-      const today = getDateParts();
-      const suggested = config.dias.find(item => !opened.has(item.dia) && Date.now() >= releaseAt(item.dia));
-      statusTitle.textContent = '¡Hoy tienes un sobre para descubrir! 💗';
-      statusTime.textContent = '¡Ya puedes abrirlo!';
-      statusHint.textContent = suggested ? `Puedes descubrir el sobre ${String(suggested.dia).padStart(2, '0')}. Solo uno nuevo hoy, mi flaquita.` : 'Puedes seguir leyendo tus recuerdos abiertos.';
+      return;
+    }
+
+    const ahora = Date.now();
+    const pendientes = config.dias.filter(item => !opened.has(item.dia) && ahora >= releaseAt(item.dia));
+
+    if (pendientes.length > 0) {
+      statusTitle.textContent = pendientes.length === 1
+        ? '¡Hay un sobre esperándote, mi flaquita! ♡'
+        : `¡Tienes ${pendientes.length} sobres esperándote, preciosa! ♡`;
+      statusTime.textContent = pendientes.length === 1
+        ? `Sobre ${String(pendientes[0].dia).padStart(2, '0')} listo para abrir`
+        : `${pendientes.length} sorpresas disponibles`;
+      statusHint.textContent = 'Puedes abrir hoy todos los sobres de fechas anteriores que tengas pendientes, y volver a leer los que ya abriste.';
+      return;
+    }
+
+    const siguiente = config.dias.find(item => !opened.has(item.dia) && ahora < releaseAt(item.dia));
+    if (siguiente) {
+      statusTitle.textContent = siguiente.dia === 1
+        ? 'Nuestra historia empieza el 1 de diciembre 💌'
+        : 'Tu próxima sorpresa está en camino ♡';
+      statusTime.textContent = formatRemaining(releaseAt(siguiente.dia) - ahora);
+      statusHint.textContent = `El sobre ${String(siguiente.dia).padStart(2, '0')} se abre el ${siguiente.dia} de diciembre a medianoche, hora de Colombia. Mientras tanto, puedes releer tus recuerdos.`;
     }
   }
 
@@ -129,13 +130,18 @@
       const button = calendar.querySelector(`[data-day="${item.dia}"]`);
       if (!button) return;
       const state = stateForDay(item.dia);
+      const isPastPending = state === 'ready' && Date.now() >= releaseAt(item.dia + 1);
       button.classList.toggle('opened', state === 'opened');
-      button.classList.toggle('locked', state === 'future' || state === 'used');
+      button.classList.toggle('locked', state === 'future');
       button.classList.toggle('today-ready', state === 'ready');
       button.querySelector('.day-icon').textContent = state === 'opened' ? '💗' : state === 'ready' ? item.icono : '🔒';
-      button.querySelector('.day-mark').textContent = state === 'opened' ? 'Abierto ♡' : state === 'ready' ? 'Abrir sobre' : state === 'used' ? 'Mañana ♡' : 'Próximamente';
-      button.setAttribute('aria-label', state === 'opened' ? `Volver a leer el sobre ${item.dia}` : state === 'ready' ? `Abrir sobre ${item.dia}` : state === 'used' ? `Sobre ${item.dia}: hoy ya abriste uno; toca para ver la cuenta regresiva` : `Sobre ${item.dia}: se abre el ${item.dia} de diciembre; toca para ver cuánto falta`);
-      button.title = state === 'ready' ? 'Abrir tu regalo de hoy' : state === 'opened' ? 'Volver a leer esta carta' : 'Toca para ver cuánto falta ♡';
+      button.querySelector('.day-mark').textContent = state === 'opened' ? 'Abierto ♡' : state === 'future' ? 'Próximamente' : isPastPending ? 'Pendiente ♡' : 'Abrir sobre';
+      button.setAttribute('aria-label', state === 'opened'
+        ? `Volver a leer el sobre ${item.dia}`
+        : state === 'ready'
+          ? `Abrir sobre ${item.dia}${isPastPending ? ' pendiente' : ' de hoy'}`
+          : `Sobre ${item.dia}: se abre el ${item.dia} de diciembre; toca para ver cuánto falta`);
+      button.title = state === 'ready' ? 'Abrir tu regalo' : state === 'opened' ? 'Volver a leer esta carta' : 'Toca para ver cuánto falta ♡';
     });
   }
 
@@ -144,17 +150,16 @@
     else dialog.setAttribute('open', '');
   }
 
-  function showWaiting(item, state) {
-    activeCountdown = { day: item.dia, state, target: state === 'future' ? releaseAt(item.dia) : nextMidnight() };
+  function showWaiting(item) {
+    activeCountdown = { day: item.dia, target: releaseAt(item.dia) };
     dialogContent.replaceChildren();
     dialogContent.append(element('div', 'dialog-icon waiting-icon', '💌'));
     dialogContent.append(element('p', 'dialog-kicker', `Sobre ${String(item.dia).padStart(2, '0')} · Solo para Luisa`));
-    const heading = element('h2', 'dialog-title', state === 'future' ? 'Todavía no, mi flaquita ♡' : 'Por hoy, un detallito es suficiente ♡');
+    const heading = element('h2', 'dialog-title', 'Todavía no, mi flaquita ♡');
     heading.id = 'dialog-title';
     dialogContent.append(heading);
-    dialogContent.append(element('p', 'dialog-message', state === 'future'
-      ? `Este sobre guarda una sorpresa que solo podrás descubrir el ${item.dia} de diciembre. Te prometo que vale la pena esperar, preciosa. 💗`
-      : 'Mi niña, hoy ya abriste un sobre nuevo. Puedes volver a leer todos los que hayas abierto, pero para descubrir uno nuevo tendremos que esperar a mañana. 💗'));
+    dialogContent.append(element('p', 'dialog-message',
+      `Este sobre guarda una sorpresa que solo podrás descubrir el ${item.dia} de diciembre. Te prometo que vale la pena esperar, preciosa. 💗`));
     const timer = element('div', 'waiting-timer');
     timer.append(element('span', 'waiting-caption', 'Falta exactamente'));
     const digits = element('strong', 'waiting-digits', formatRemaining(activeCountdown.target - Date.now()));
@@ -167,8 +172,8 @@
   }
 
   function handleDayClick(item) {
-    const state = stateForDay(item.dia); // Siempre comprobar de nuevo la fecha.
-    if (state === 'future' || state === 'used') showWaiting(item, state);
+    const state = stateForDay(item.dia); // Comprobar siempre la fecha actual.
+    if (state === 'future') showWaiting(item);
     else { activeCountdown = null; openDay(item); }
   }
 
