@@ -5,7 +5,7 @@
   // CONFIGURACIÓN DE WHATSAPP
   // Escribe tu número con indicativo 57, sin + ni espacios.
   // Si queda vacío, Luisa elegirá el contacto en WhatsApp.
-  const WHATSAPP_DESTINO = '';
+  const WHATSAPP_DESTINO = '573112180099';
 
   const config = window.CALENDARIO;
   if (!config || !Array.isArray(config.dias)) {
